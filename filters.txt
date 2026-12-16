@@ -42664,7 +42664,7 @@ $websocket,domain=pornhub.com|redtube.com|redtube.com.br|tube8.com|tube8.es|tube
 /ht_cookielaw.js
 /hustle/assets/hustle-ui/js/hustle-ui.min.js
 /hw-cookie-consent/latest/embed.js
-/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizp.cc
+/i.imgur.com/*.gif$domain=www.baprang1.com|listnhacai88.com|rakhoizbn.cc
 /i/npage/*$script,third-party
 /i_CookieConsent.js
 /ibeugdpr.js
@@ -57505,6 +57505,7 @@ github.com##.hx_cookie-banner
 github.com##.js-notice-dismiss[data-analytics-visible]
 github.com##.signup-prompt
 github.com##[aria-labelledby="subscribe-to-newsletter"]
+github.com##div[data-ccr-holiday-offer-card]
 github.com#?#.dashboard-changelog:has-text(Latest from our changelog)
 githubstatus.com###subscribe-to-newsletter
 githubstatus.com##.btn[href="https://resources.github.com/newsletter/"]
@@ -60742,7 +60743,7 @@ kesq.com##.code-block-22
 ketqua16.net##.baloon
 ketqua16.net##.col-sm-10.kqcenter
 ketqua16.net##.kqbackground.vien ~ a[target="_blank"]
-ketqua16.net,nghean24h.vn,new.tructiepnba.me,tv.manhvl.com,bongdainfox.tv,www.baprangtv.com,thapcam73.live,thapcam73.life,i2pd.website##a[rel="nofollow"]
+ketqua16.net,nghean24h.vn,new.tructiepnba.me,tv.manhvl.com,bongdainfox.tv,www.baprang1.com,thapcam73.live,thapcam73.life,i2pd.website##a[rel="nofollow"]
 keukenloods.nl##.cookie-notification
 keuze.nl###cookie_consent
 keyboard.cool##.gdpr-nag
@@ -63922,8 +63923,6 @@ myhentaicomics.com##[style$="height: 250px; display: inline-block;"]
 myhentaigallery.com##.header-image
 myhome.nifty.com##.bottom-follow-modal
 myhome.nifty.com##[data-tracking-selfmade-smart-app-banner]
-myhotelphuket.com###popup-ad-box
-myhotelphuket.com##.banner-ad
 myhouseabroad.com,njuskalo.hr,starbuy.sk.data10.websupport.sk#@#.ad_item
 myigetit.com#@#.cky-classic-bottom.cky-consent-container
 myinstants.com##.desktop-larger-banner-ad
@@ -66295,6 +66294,7 @@ phimsexmoi3xs.net,xxsexhihi.cc,javhdz.to,laalmirchitakeaway.co.uk##.catfish-bott
 phimvs.sbs###mb-catfish
 phimvs.sbs###pc-catfish
 phimvs.sbs##.popUpBannerBox
+phimvtv.org,sexmupxinh.net,xxsexhihi.cc,sexviet88.ink##.xx-ads
 phnaverandach.cz,realbonus.cz##.cookies-popup-short
 phobs.net###phobs-cookie-consent
 phoca.cz##.cc-trigger
@@ -66418,11 +66418,9 @@ pinkvilla.com##.new--lttr--sec
 pinkvilla.com##.skinnerAd
 pinnacle.com##div[data-test-id="Cookie-PolicyBanner"]
 pinpointproperties.com##.cookie-authority
-pinterest.*##div[data-grid-item]:has([data-test-pin-id] [data-test-id^="one-tap-desktop"] > a[href^="http"][rel="nofollow"]):not(body > div)
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
 pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*="/pin/"]))
 pinterest.com##[role="listitem"]:has([class="box_k"] + [class="box_k marginTop100_1u"]):not(:has([href*="/pin/"]))
-pinterest.com##a[href*="&epik="]
 pinterest.com#?#div[data-grid-item]:has(a:has-text(/(Ad|Sponsored|Sponsorisé|Gesponsert|Gesponsord|Promocionado|Patrocinado|Sponsorizzato|Sponsorowane|広告|贊助內容|赞助的 Pin 图|후원 핀|ממומן|قيد الدعم|Được tài trợ|प्रायोजित|স্পনসর করা|స్పాన్సర్ చేసారు|Спонсорований)[\u200B-\u200D\uFEFF]*$/))
 pinterest.com,reddit.com###credential_picker_container
 pinterest.com,reddit.com###credential_picker_iframe
@@ -67690,12 +67688,12 @@ raisa.aeonstore.id##.site-gdpr
 rajabacklink.com###idpop_cookie
 rakennusmaailma.fi###elevator
 rakentaja.fi###scrak_CONT_keski
-rakhoizp.cc###wap_bottombanner
-rakhoizp.cc##.bookmaker-selector-container
-rakhoizp.cc##.btn-8xbet
-rakhoizp.cc##.btn-odds
-rakhoizp.cc##.footer-banner
-rakhoizp.cc##.sk_balloon
+rakhoizbn.cc###wap_bottombanner
+rakhoizbn.cc##.bookmaker-selector-container
+rakhoizbn.cc##.btn-8xbet
+rakhoizbn.cc##.btn-odds
+rakhoizbn.cc##.footer-banner
+rakhoizbn.cc##.sk_balloon
 rakuten.com###id_parent_rrPlacementTop
 rakuten.com##div[data-productid]:has(a[href*="&fbbaid="])
 rakuten.com##div[data-productid]:has(div.productList_sponsoredAds_RUS)
@@ -68339,8 +68337,6 @@ roompot.de##.background-fade
 roosterteeth.com##.vjs-marker
 rootforamerica.com##div[id^="PopupOverLay_SF_"]
 rootforamerica.com##div[id^="pframe_SF_"]
-rophim10.asia##.adserver
-rophim10.asia##.mt-3.topics-line.topics-grid.topics-list
 rosbank.ru###personal-data-processing
 roseburnbar.co.uk###comp-jhspwm9f
 roseindia.net##.col-md-4
@@ -69125,7 +69121,6 @@ sex3.com##.add-box
 sex3.com##.adv-leftside
 sexbot.com##div[style="width:300px;height:20px;text-align:center;padding-top:30px;"]
 sexedchat.com###warning-popup
-sexhayvn.pro,sexmupxinh.net,xxsexhihi.cc,sexviet88.ink##.xx-ads
 sexhd.pics##.relativebottom
 sexhd.pics##.tx
 sexhd.pics##a[href^="/direct/"]
@@ -72744,9 +72739,9 @@ trakt.tv##.playwire
 trakt.tv##[data-snigel-id]
 trakt.tv##a[class^="hu-ck-s-t-er-"][target="_blank"]
 trampaboards.com###eu_cookie_instructions
-tramphim.sbs##.min-h-screen>.fixed.select-none
-tramphim.sbs##aside.fixed
-tramphim.sbs##main>.fixed
+tramphim.skin##.min-h-screen>.fixed.select-none
+tramphim.skin##aside.fixed
+tramphim.skin##main>.fixed
 traningspartner.se##.sd-object-if > .sd-object-code
 tranny.one##.th-ba
 trannygem.com##.in_player_video
@@ -75056,14 +75051,14 @@ www.7mvn666.com##tr[id^="word_"]
 www.asianbookie.org##a[href^="/cgi-bin/to.cgi"]
 www.asu.baby##.nhacai
 www.asu.baby##.nhacai2
-www.baprangtv.com##.BanerTop100
-www.baprangtv.com##.adv-300-right
-www.baprangtv.com##.banner-preload-container
-www.baprangtv.com##div[class^="catfish-"]
-www.baprangtv.com,amlich.org##.banner-container
-www.baprangtv.com,misseschloe.co.za##.catfish-top
-www.baprangtv.com,misseschloe.co.za,vn-motchill.com##.catfish-bottom
-www.baprangtv.com,vn-motchill.com##.banner-preload
+www.baprang1.com##.BanerTop100
+www.baprang1.com##.adv-300-right
+www.baprang1.com##.banner-preload-container
+www.baprang1.com##div[class^="catfish-"]
+www.baprang1.com,amlich.org##.banner-container
+www.baprang1.com,misseschloe.co.za##.catfish-top
+www.baprang1.com,misseschloe.co.za,vn-motchill.com##.catfish-bottom
+www.baprang1.com,vn-motchill.com##.banner-preload
 www.channelnewsasia.com##.google-preferred__button-wrapper
 www.clbgamesvn.com##.bannerBox
 www.clbgamesvn.com##.footerBanner
@@ -75687,6 +75682,8 @@ zajezdniaannopol.pl##.widgets-5
 zakumuiza.lv##.cookieInfoContainer
 zalora.co.id,zalora.co.th,zalora.com.hk,zalora.com.my,zalora.com.ph,zalora.com.tw,zalora.sg#@#.advertisement-block
 zamunda.net##.gdprcookie
+zasdugunsalonlari.com###popup-ad-box
+zasdugunsalonlari.com##.banner-ad
 zazrakfilm.com###section_553754114
 zazrakfilm.com##.section-catfish
 zazzle.com##.EmailSignupForm
@@ -77014,6 +77011,7 @@ zylom.com###headerbar_privacy
 ||62a53367c9.com^
 ||62ad.com^
 ||62ad.com^$popup
+||62f439dde7.com^
 ||6328f5f69d.com^
 ||632a08d66b.com^
 ||6341e249b2.com^
@@ -77036,6 +77034,7 @@ zylom.com###headerbar_privacy
 ||653727308e.com^
 ||659nnfwpupr5j2y83xu.cfd^
 ||65fcb6f3fe.com^
+||65l6lunon8nu2wcykfe.rest^
 ||65on65gofrvc3wcj2yh.cfd^
 ||65spy7rgcu.com^$document
 ||666f69c8bb.com^
@@ -77043,6 +77042,7 @@ zylom.com###headerbar_privacy
 ||66e9b9c4fd.com^
 ||66f5dd9691.com^
 ||66pxwy2r6q5v5qe.rest^
+||674n92lq5gbrui1jzc7k33bvwbqe4.cfd^
 ||67c15249d7.com^
 ||67o3ee9ywrp69eqz7w.cfd^
 ||680dd52882.com^
@@ -77416,6 +77416,7 @@ zylom.com###headerbar_privacy
 ||9fcd0e3ecc.com^
 ||9fe32291ce.com^
 ||9ff1a25009.com^
+||9fjc23irftnzchqq7eo.cfd^
 ||9fqqxlhki9wz7ej3.cfd^
 ||9hito.com^$third-party
 ||9hkv3j6ql4n2ego4f1npgj1lng2oh3php.cfd^
@@ -77846,6 +77847,7 @@ zylom.com###headerbar_privacy
 ||acictsjxqbsob.website^
 ||acidcostunnatural.com^
 ||acidickoussin.cfd^
+||acidicshoulder.pro^
 ||acinousidleset.com^
 ||acirslblqcjqv.space^
 ||ackcdn.net^
@@ -77865,6 +77867,7 @@ zylom.com###headerbar_privacy
 ||acmexxx.com^$third-party
 ||acoasmvariermunguba.cyou^
 ||acoineoodlinstaivers.cyou^
+||acolousjustify.rest^
 ||acoolalangin.qpon^
 ||acornorchid.com^
 ||acorntar.com^
@@ -78558,6 +78561,7 @@ zylom.com###headerbar_privacy
 ||adprime.com^$third-party
 ||adprnvjzubygw.online^
 ||adprofits.ru^$third-party
+||adpumqncovvvc.online^
 ||adpushup.com^$third-party
 ||adqsqmeyixjaf.online^
 ||adquake.com^
@@ -78622,7 +78626,7 @@ zylom.com###headerbar_privacy
 ||ads.123net.jp^$redirect=nooptext
 ||ads.avocet.io^$third-party
 ||ads.betfair.com^
-||ads.bizwd.net^$image,domain=myhotelphuket.com
+||ads.bizwd.net^$image,domain=zasdugunsalonlari.com
 ||ads.cc^$third-party
 ||ads.dzeko11.st^
 ||ads.funmora.com^
@@ -78732,6 +78736,7 @@ zylom.com###headerbar_privacy
 ||adsgateway.net^
 ||adsgateway.net^$document
 ||adsgig.com^
+||adsgravity.io^
 ||adsgravity.io^$third-party
 ||adshack.com^
 ||adshares.net^$third-party
@@ -79142,6 +79147,7 @@ zylom.com###headerbar_privacy
 ||afdads.com^
 ||afdcghrbqxxdr.space^
 ||afddnrtqjixxq.space^
+||afders.org^
 ||afdhlmqknpjuv.website^
 ||afdqijrzwjcls.website^
 ||afenildrapingdissect.cfd^
@@ -79619,6 +79625,7 @@ zylom.com###headerbar_privacy
 ||ajfnee.com^
 ||ajfqftuacgmkq.site^
 ||ajggnilcptlgz.site^
+||ajgmkcjhdnbld.space^
 ||ajgqizdtuox.in^
 ||ajizkkarmlzxb.space^
 ||ajjgakza.in^
@@ -79813,6 +79820,7 @@ zylom.com###headerbar_privacy
 ||alibirasppoliteness.com^
 ||alibisboast.com^
 ||alicdn.com/puckinn/cookie-consent-sdk/
+||alicheldackers.com^
 ||alidasiping.qpon^
 ||alidspiglets.cyou^
 ||alienateditem.com^
@@ -80257,6 +80265,7 @@ zylom.com###headerbar_privacy
 ||anhwdbb.com^
 ||anigo.to^$third-party
 ||anihoxnwucxaj.website^
+||anijcwkpwcznj.website^
 ||anileheman.cyou^
 ||animasoorie.com^
 ||animatebookstore.com/js/smartbanner/smart-app-banner.js
@@ -80325,6 +80334,7 @@ zylom.com###headerbar_privacy
 ||anonymousads.com^
 ||anonymousdemographics.com^$third-party
 ||anopiasbeguine.qpon^
+||anopportunitytost.info^
 ||anosiaknesset.cfd^
 ||another-photo.pro^
 ||anothereldestprogeny.com^
@@ -80538,6 +80548,7 @@ zylom.com###headerbar_privacy
 ||apkcube.com/loader.js
 ||apkomwofwbbjt.space^
 ||apkyeimuizlax.space^
+||apl73.xyz^
 ||aplasiabahaist.cyou^
 ||aplentymykiss.com^
 ||aplpmvfnyoxji.space^
@@ -81409,6 +81420,7 @@ zylom.com###headerbar_privacy
 ||avenuenineteenthendorsement.com^
 ||average-movie.com^
 ||average-statement.com^
+||averageblue.com^
 ||averinierne.cyou^
 ||averoconnector.com^$third-party
 ||avestastupendfreit.cyou^
@@ -81944,6 +81956,8 @@ zylom.com###headerbar_privacy
 ||bangready.com^$third-party
 ||bangtyranclank.com^
 ||banhq.com^
+||baniansdrinks.rest^
+||banjukespintry.com^
 ||bankerconcludeshare.com^
 ||bankergracestool.com^
 ||bankingbloatedcaptive.com^
@@ -81997,6 +82011,7 @@ zylom.com###headerbar_privacy
 ||banteryisuret.cyou^
 ||baomoi.com$csp=script-src data: blob: * 'self' 'unsafe-inline'
 ||baonga.com/FileUpload/Images/*banner
+||baovhfivpzfhh.site^
 ||baptizeballroomlotion.com^
 ||baptizeillusion.com^
 ||bapzzmqirewtn.space^
@@ -82021,6 +82036,7 @@ zylom.com###headerbar_privacy
 ||bargeesaryan.cfd^
 ||bargingjabber.com^
 ||barhaldefines.cyou^
+||baridnecker.com^
 ||barkeepscegger.cyou^
 ||barkequilibrium.com^
 ||barnabaslinger.com^
@@ -82061,6 +82077,7 @@ zylom.com###headerbar_privacy
 ||bassusillamon.com^
 ||bastabugie.it/it/cookies.js
 ||bastianrugging.cfd^
+||bastidetath.com^
 ||bastsscotty.com^
 ||batch.com^$third-party
 ||batcrack.icu^
@@ -82135,6 +82152,7 @@ zylom.com###headerbar_privacy
 ||bbgfssicevqpa.space^
 ||bbgpcdvxaumdz.site^
 ||bbgqypfqaojga.online^
+||bbhxhvmihnwyo.space^
 ||bbiklzuzmsylk.online^
 ||bbillmkzarhwh.online^
 ||bbinfpwtwdhpw.website^
@@ -82252,6 +82270,7 @@ zylom.com###headerbar_privacy
 ||bdutrfpls.com^
 ||bduwesnxbmmjq.site^
 ||bdvcnxgolgaft.website^
+||bdvdeygkhsadw.website^
 ||bdwahasy.com^
 ||bdwlbrozfnlah.online^
 ||bdwszttlibevp.space^
@@ -82264,9 +82283,11 @@ zylom.com###headerbar_privacy
 ||beakfuljato.com^
 ||beaksattargarron.cfd^
 ||bealafulup.com^
+||beamishkeyletpangium.cyou^
 ||beap.gemini.yahoo.com^
 ||bearinggulp.com^
 ||bearscutte.com^
+||beastcelia.com^
 ||beastlyfluke.com^
 ||beatforumsubstitute.com^
 ||beatsderout.com^
@@ -82289,6 +82310,7 @@ zylom.com###headerbar_privacy
 ||becketcoffee.com^
 ||beckett.design/system/scripts/apc/apc.js
 ||beckslouping.cfd^
+||beclownhaggard.rest^
 ||becomeapartner.io^$popup
 ||becoquin.com^$popup
 ||becorsolaom.com^
@@ -82376,6 +82398,7 @@ zylom.com###headerbar_privacy
 ||behvjsweshylu.online^
 ||beigedevotedcockpit.com^
 ||beignetwabber.cyou^
+||beingravers.cyou^
 ||beixisys.com^
 ||bejagmgbyydxi.online^
 ||bejewelfozy.com^
@@ -82425,6 +82448,7 @@ zylom.com###headerbar_privacy
 ||bemachopor.com^$popup
 ||bemataabaze.com^
 ||bemawalla.com^
+||bemeetyappy.com^
 ||bemiresdeinos.qpon^
 ||bemistssabringfodge.cyou^
 ||bemlgunlaqxgv.site^
@@ -82441,6 +82465,7 @@ zylom.com###headerbar_privacy
 ||bemolhagrubber.cyou^
 ||bemolthervati.com^
 ||bemottoincord.com^
+||bemudlycidaeoughts.cyou^
 ||bemusedlyrurusarsons.cfd^
 ||benabmoellonunpious.cyou^
 ||benacusumbos.cfd^
@@ -82486,6 +82511,7 @@ zylom.com###headerbar_privacy
 ||berangkasilmu.com^$third-party
 ||berapt-medii.com^$popup
 ||berettalaccicingreve.qpon^
+||berheubdjrmu.com^
 ||beringmedia.com^$third-party
 ||beringterm.com^
 ||berkpengun.com^
@@ -82678,6 +82704,7 @@ zylom.com###headerbar_privacy
 ||bfatejqxzleqa.site^
 ||bfazufjxdghdt.website^
 ||bfblyaqvcnaat.space^
+||bfczpkltindiv.website^
 ||bfdzzedkdfjts.site^
 ||bfe6b914a1.com^
 ||bfeoncaflpt.in^
@@ -82751,6 +82778,7 @@ zylom.com###headerbar_privacy
 ||bhbupjuxebpxd.online^
 ||bhbydrisbxmnu.site^
 ||bhciqwzxqtccc.online^
+||bhffcosoneydf.online^
 ||bhfrnzxxcxhbn.store^
 ||bhfrttttyyruo.store^
 ||bhfzloklqsxsg.online^
@@ -83280,6 +83308,7 @@ zylom.com###headerbar_privacy
 ||blotecardthumb.com^
 ||blotternongoulan.cyou^
 ||blottomolassy.cfd^
+||blowiervialstripl.cyou^
 ||blowingwind.xyz^
 ||blownshortia.com^
 ||blowsperatecappers.cfd^
@@ -83450,6 +83479,7 @@ zylom.com###headerbar_privacy
 ||bntpbhktnkjrn.site^
 ||bntuycxcotmwp.space^
 ||bntvpmcqdmzgf.online^
+||bnudvbnkebtzp.online^
 ||bnwpawfhzxcpw.site^
 ||bnwqxlwbfyeho.online^
 ||bnxmbfmkxylti.space^
@@ -83518,6 +83548,7 @@ zylom.com###headerbar_privacy
 ||boingacridly.com^
 ||boingbroggle.qpon^
 ||boipscvjhuyyi.space^
+||boiteuangtitbits.cyou^
 ||bojegoju.top^
 ||bojel.com^
 ||bokbxunnvmxtm.online^
@@ -83985,6 +84016,7 @@ zylom.com###headerbar_privacy
 ||brilllantsdates.net^
 ||brimfulculti.cfd^
 ||brinedhowlsissei.qpon^
+||bringedenrib.click^
 ||bringlrecl.cyou^
 ||bringmesports.com^$popup
 ||brinierfulmarsabaxial.cfd^
@@ -84149,6 +84181,7 @@ zylom.com###headerbar_privacy
 ||bsptcqnovtxdq.site^
 ||bspyoibtwrrc.com^
 ||bsqhqpzlidgjj.site^
+||bsqynihsmtver.website^
 ||bsrhfkduruehf.online^
 ||bssgnowkrcjpm.online^
 ||bsurggbhxbm.com^
@@ -84251,6 +84284,7 @@ zylom.com###headerbar_privacy
 ||budcooeys.com^
 ||buddhiknutty.com^
 ||buddievidian.com^
+||buddyhold.com^
 ||budgerdowning.qpon^
 ||budgetezy.org^
 ||budgetezy.org^$popup
@@ -84266,6 +84300,7 @@ zylom.com###headerbar_privacy
 ||buffooncountabletreble.com^
 ||buffooncountabletreble.com^$popup
 ||bufingarribes.com^$popup
+||bufvrxymutjwx.online^
 ||bugalaeddied.com^
 ||bugaruche.com^
 ||buggedsnuggly.com^
@@ -84282,6 +84317,7 @@ zylom.com###headerbar_privacy
 ||bugsuntress.cfd^
 ||buhhrcekgaspp.space^
 ||buiimifrliflc.website^
+||buildedclubbywigs.cyou^
 ||buildkarrisitter.cfd^
 ||buildnaq91.site^
 ||buildsstate.com^
@@ -84529,6 +84565,7 @@ zylom.com###headerbar_privacy
 ||bwtubspjogxsz.space^
 ||bwujpusmudu.in^
 ||bwuonpqazac.in^
+||bwusgcsnoaxou.online^
 ||bwuwognt.com^
 ||bwvffebbohhiv.site^
 ||bwvgtmxrqmkwv.website^
@@ -84544,6 +84581,7 @@ zylom.com###headerbar_privacy
 ||bxflacvuc.com^
 ||bxfvaugytecwq.online^
 ||bxgxdcdnvons.com^
+||bxgyvwuizfipu.website^
 ||bxhnfmijbikzg.space^
 ||bxhnjzyusvery.website^
 ||bxkhoojkyzdbn.website^
@@ -84625,6 +84663,7 @@ zylom.com###headerbar_privacy
 ||bzdljwenoqfbw.online^
 ||bzdtdagnyiven.space^
 ||bzdutznootnvg.website^
+||bzefcjifovbgx.website^
 ||bzeofwfstrgb.com^
 ||bzeospwyuungc.site^
 ||bzlhbajvnuatq.site^
@@ -84734,6 +84773,7 @@ zylom.com###headerbar_privacy
 ||cadskiz.com^
 ||cadwgsofoyxky.site^
 ||caehtveorphwc.space^
+||caestusfatback.com^
 ||cafeqnugevtpm.website^
 ||cafewarriors.com^
 ||caffeine.tv/embed.js
@@ -84801,6 +84841,7 @@ zylom.com###headerbar_privacy
 ||calymmapoesy.qpon^
 ||calypsosizing.click^
 ||calyxesmailie.cyou^
+||calyxtissued.click^
 ||cam-content.com/banner/$third-party
 ||cam-lolita.net^$third-party
 ||cam4.com/?$popup
@@ -84832,6 +84873,7 @@ zylom.com###headerbar_privacy
 ||camhub.cc/static/js/bgscript.js
 ||camiocw.com^
 ||camiontorques.click^
+||camizepobedy.cfd^
 ||camliveshow.xyz^
 ||camliveshow.xyz^$document
 ||camliveshow.xyz^$popup
@@ -85033,6 +85075,7 @@ zylom.com###headerbar_privacy
 ||carnouswoodeny.com^
 ||caroda.io^$third-party
 ||carolezaptiehjimpest.cyou^
+||caromelripsaw.cyou^
 ||carotpoietictopes.qpon^
 ||carpalsgeneuradiiamb.qpon^
 ||carpdidactsautoput.qpon^
@@ -85107,6 +85150,7 @@ zylom.com###headerbar_privacy
 ||casketdropperregalia.com^
 ||casparlacquer.com^
 ||caspervisiveogor.cyou^
+||cass-romandie.org^
 ||cassavasnurl.cyou^
 ||casseaku.cfd^
 ||cassiasgite.cfd^
@@ -85341,7 +85385,7 @@ zylom.com###headerbar_privacy
 ||cdn.kelpo.cloud^
 ||cdn.ktbch.cloud^
 ||cdn.lfastcdn.com/2026/04/dzzmi8.gif$image
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizp.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizbn.cc
 ||cdn.makemula.ai/js/mula.js
 ||cdn.manga9.co^
 ||cdn.mcnn.pl^$third-party
@@ -85639,6 +85683,7 @@ zylom.com###headerbar_privacy
 ||cfusionsys.com^
 ||cfvqapvwftyle.online^
 ||cfxoaljlopydq.online^
+||cfzgyroisrpse.website^
 ||cgagnozqluasq.online^
 ||cgarrcofpmpxp.site^
 ||cgbgdgcdmahpd.space^
@@ -86011,6 +86056,7 @@ zylom.com###headerbar_privacy
 ||ciljdvxizjqqt.online^
 ||cilmdsifiezyk.space^
 ||cinarra.com^$third-party
+||cinchwrap.com^
 ||cinemadeck.com/ifr/
 ||cingleanlagelollup.cyou^
 ||cinixuubxrczz.online^
@@ -86615,6 +86661,7 @@ zylom.com###headerbar_privacy
 ||cmtrkg.com^$popup
 ||cmu8y2wm12ooip4nm.cfd^
 ||cmusnauluocou.online^
+||cmvgisitaslsd.online^
 ||cmxtbxbynqi.com^
 ||cmyvivsamx.in^
 ||cmyyrxuwxglbs.space^
@@ -86983,6 +87030,7 @@ zylom.com###headerbar_privacy
 ||confirmsubscription.com^$third-party
 ||conflabakhara.click^
 ||conflabbegan.com^
+||conflowwailful.click^
 ||conforama-push.com^$third-party
 ||conformityexpertgrounds.com^
 ||confrontationdrunk.com^
@@ -87075,6 +87123,7 @@ zylom.com###headerbar_privacy
 ||consentrecruit.com^
 ||consenttool.haendlerbund.de^
 ||consequencerelic.com^
+||consequentlys.com^
 ||conservefelt.com^
 ||considerableinsanityaside.com^
 ||considerablerider.com^
@@ -87627,6 +87676,7 @@ zylom.com###headerbar_privacy
 ||crapunpredictablefiddle.com^
 ||craretypobar.cyou^
 ||crashergamines.cyou^
+||crateport.info^
 ||cratestable.com^
 ||cratevamoses.rest^
 ||craurxxwkhbup.space^
@@ -88263,6 +88313,7 @@ zylom.com###headerbar_privacy
 ||cwicybzyryttv.space^
 ||cwimdusmizcma.site^
 ||cwjsqxncdsvni.website^
+||cwkbitbivzcpc.site^
 ||cwlnrlnmalwof.site^
 ||cwlrlyxjmctws.online^
 ||cwn0drtrk.com^$popup
@@ -88375,6 +88426,7 @@ zylom.com###headerbar_privacy
 ||czardasder.com^
 ||czardasshammas.qpon^
 ||czarishtampans.com^
+||czatal.com^
 ||czater.pl/assets/sounds/
 ||czb1wgqx79lef2c.rest^
 ||czbzqmwgvasbn.online^
@@ -90215,6 +90267,7 @@ zylom.com###headerbar_privacy
 ||detrusshidage.com^
 ||detunedverbssublet.cfd^
 ||deturbcordies.com^
+||deusvardy.com^
 ||deutontaper.cyou^
 ||deuxseethe.com^
 ||dev-adblocker.workers.dev^
@@ -90268,6 +90321,7 @@ zylom.com###headerbar_privacy
 ||df80k0z3fi8zg.cloudfront.net^
 ||dfb24776dd.com^
 ||dfberatcfobzr.online^
+||dfbuahiebtjcu.space^
 ||dfcqsybwzgnzy.online^
 ||dfdgfruitie.xyz^
 ||dfdlicqugsbo.com^
@@ -90400,6 +90454,7 @@ zylom.com###headerbar_privacy
 ||dialledidesia.qpon^
 ||dialling-abutory.com^
 ||dialswhaudevolve.cyou^
+||diamatpaiwari.com^
 ||dianomi.com/brochures.epl?
 ||dianomi.com/click.epl
 ||dianomi.com^$document
@@ -90811,6 +90866,7 @@ zylom.com###headerbar_privacy
 ||dkbplndtgstzj.site^
 ||dkcarxqotiviv.website^
 ||dkcytgjitmlkd.space^
+||dkekeokuibsue.site^
 ||dkenfoazc.in^
 ||dkeoghhmu.in^
 ||dkewfvvgmvuou.site^
@@ -90859,6 +90915,7 @@ zylom.com###headerbar_privacy
 ||dlftv.org^
 ||dlfzswefybaff.website^
 ||dlgfjyfttmujj.space^
+||dlgphfmqxnysc.site^
 ||dlguehzfijdys.website^
 ||dlgzwnalpxske.site^
 ||dlh8c15zw7vfn.cloudfront.net^
@@ -90985,6 +91042,7 @@ zylom.com###headerbar_privacy
 ||dnrnxtxilgal.com^
 ||dnrplhluklgsh.site^
 ||dnruxsmbzfubm.website^
+||dnsafyhyqodmp.website^
 ||dnscloud.github.io/js/waypoints.min.js
 ||dnslytics.com/images/ads/
 ||dntcxzpwzgdds.space^
@@ -91153,6 +91211,7 @@ zylom.com###headerbar_privacy
 ||dotalsamisentrompe.cfd^
 ||dotardslosh.com^
 ||dotcpzrbubnss.space^
+||doting-luck.com^
 ||dotlikenoilercurara.cfd^
 ||dotmailer-surveys.com^$third-party
 ||dotomi.com^$third-party
@@ -91996,6 +92055,7 @@ zylom.com###headerbar_privacy
 ||dukhntrona.rest^
 ||dukingdraon.com^$popup
 ||dukjinqup.in^
+||dukkerpunkin.rest^
 ||dukltbnagegre.space^
 ||dulcianatinga.com^
 ||dulcinflowers.cyou^
@@ -92326,6 +92386,7 @@ zylom.com###headerbar_privacy
 ||eaeiacjiwsufg.site^
 ||eaetyfdjguduu.site^
 ||eafheomvxy.com^
+||eafplbohfueml.space^
 ||eagerangle.com^
 ||eagerbrass.com^
 ||eagercandy.com^
@@ -92532,6 +92593,7 @@ zylom.com###headerbar_privacy
 ||ecxufxavldnpd.site^
 ||ecyklqrkcz.com^
 ||ecypazzlxorfg.online^
+||ecyzvuwfogdwd.website^
 ||ed2k.2x4u.de/mfc/
 ||ed49f13aad.com^
 ||edaciousedaciousozgiggle.com^
@@ -92719,6 +92781,7 @@ zylom.com###headerbar_privacy
 ||egamiplatform.tv^$third-party
 ||egaqgnwwapaqi.site^
 ||egaxybiqeramc.space^
+||egbdvmytzqtih.com^
 ||egbggijlkjwoo.space^
 ||egczoevqyffdo.site^
 ||egemetembunbv.space^
@@ -92864,10 +92927,12 @@ zylom.com###headerbar_privacy
 ||ejsxzsisfbvfm.online^
 ||ejuacikpcxjyk.online^
 ||ejubffgqqurwz.space^
+||ejuwyhbtwcuff.online^
 ||ejuyajhlppbone.com^
 ||ejwuggreielhn.site^
 ||ejwxlplhgzzhf.store^
 ||ejxaihnkjwwce.space^
+||ejykyzkevttev.space^
 ||ejzdijlxrxwlg.site^
 ||ekalpuvefezyo.website^
 ||ekamsply.com^
@@ -93235,6 +93300,7 @@ zylom.com###headerbar_privacy
 ||enhancedpennyfluctuate.com^
 ||enhancementstheirstackle.com^
 ||enheartsteamed.com^
+||enhortwrack.com^
 ||enhpltndvvczn.site^
 ||enhrkpewnbwuu.online^
 ||enigmanarrativedime.com^
@@ -93421,6 +93487,7 @@ zylom.com###headerbar_privacy
 ||epidzasjhnzoi.site^
 ||epigeumexpone.click^
 ||epigonternal.shop^
+||epikads.com^
 ||epilogortyx.com^
 ||epilovnncqduc.site^
 ||epimersdiscos.com^
@@ -93677,6 +93744,7 @@ zylom.com###headerbar_privacy
 ||esvpnjdntgr.com^$all
 ||eswnaoudswvln.site^
 ||eswpfkuwyovtm.space^
+||esxskova.com^
 ||esxxcuyrkvnjj.site^
 ||esydixdtagncd.online^
 ||esyeqegjjxuwr.website^
@@ -93703,6 +93771,7 @@ zylom.com###headerbar_privacy
 ||ethicalads.io^$third-party
 ||ethicalmafflin.qpon^
 ||ethicel.com^
+||ethideficelle.click^
 ||ethnicchristmassocks.com^
 ||ethosesbeyonds.click^
 ||ethoxycusps.com^
@@ -93845,6 +93914,7 @@ zylom.com###headerbar_privacy
 ||evilprawny.rest^
 ||evipkferdiaoy.online^
 ||evirategrallic.com^
+||evitedmolge.com^
 ||evitinglaniardbaga.cyou^
 ||evkiqntfztshq.online^
 ||evkjlmtnqwwcu.space^
@@ -93855,6 +93925,7 @@ zylom.com###headerbar_privacy
 ||evmyclkocfcnr.space^
 ||evnqhsxsrhz.com^
 ||evnrubshwdvyq.com^
+||evokeschistsdigmeat.cyou^
 ||evolok.net^$third-party
 ||evolutionadv.it^
 ||evolvemediallc.com^$third-party
@@ -93966,6 +94037,7 @@ zylom.com###headerbar_privacy
 ||exclusivepussy.com^$third-party
 ||excnn.com/templates/anime/sexybookmark/js/popup.js
 ||excruciationaccident.com^
+||excuditcycle.cfd^
 ||excuseduchess.com^
 ||excuselift.com^
 ||excuseschewerspokers.cfd^
@@ -94045,6 +94117,7 @@ zylom.com###headerbar_privacy
 ||experiencedbat.com^
 ||experimentscalp.com^
 ||experimentsgarnishhalfbrother.com^
+||expertcaterers.com^
 ||expertcoueism.cfd^
 ||exphyqtiehvre.space^
 ||expiredtexaco.com^
@@ -94184,6 +94257,7 @@ zylom.com###headerbar_privacy
 ||ezsskibjwbgfm.site^
 ||eztfcipknmgpk.online^
 ||eztjpigieaokv.site^
+||ezuqoaxakaklr.website^
 ||ezuwejmciolie.online^
 ||ezvimalk.com^
 ||ezvlssrdqevtm.site^
@@ -94443,6 +94517,7 @@ zylom.com###headerbar_privacy
 ||farsegoalie.cyou^
 ||farteniuson.com^$third-party
 ||fartmoda.com^
+||fascesidola.click^
 ||fascespro.com^
 ||fascespro.com^$document
 ||fascilideul.cfd^
@@ -94493,6 +94568,7 @@ zylom.com###headerbar_privacy
 ||fauldstragi.qpon^
 ||faultphonons.com^
 ||faunaoampitter.cyou^
+||faunataissleqintar.cyou^
 ||faunishbursted.com^
 ||faunusmt.cfd^
 ||faustermizen.click^
@@ -94519,6 +94595,7 @@ zylom.com###headerbar_privacy
 ||fbappi.co^
 ||fbbjzowgnryzw.site^
 ||fbbkummweffmoy.com^
+||fbbqdflzsfbtq.website^
 ||fbcdn2.com^
 ||fbczfaapzxncm.space^
 ||fbdata-edt.com^
@@ -94567,6 +94644,7 @@ zylom.com###headerbar_privacy
 ||fcf18679b7.com^
 ||fcfelxzilblvm.site^
 ||fcfgnzaozklfp.space^
+||fcfkcnduikpsp.site^
 ||fcgtrj.com^
 ||fcharspeeder.com^
 ||fchgkvsqusran.site^
@@ -94715,6 +94793,7 @@ zylom.com###headerbar_privacy
 ||fentpsyllid.com^
 ||fenxwelzmarye.space^
 ||feodumcresc.cfd^
+||feodumreit.cyou^
 ||feowerdamping.com^
 ||fepzcgbdreazc.site^
 ||feqriiemuqxis.online^
@@ -94802,6 +94881,7 @@ zylom.com###headerbar_privacy
 ||ffsrxeamzwtsl.website^
 ||ffthhjnnrznmu.space^
 ||fftvarabrusqk.website^
+||ffubmgajwgoiw.online^
 ||ffuonqdlvkdpm.online^
 ||ffvdkfnqfcbhl.space^
 ||ffvkpaejkvttk.online^
@@ -94846,6 +94926,7 @@ zylom.com###headerbar_privacy
 ||fh-dxy.com^
 ||fh-wgt.com^
 ||fh259by01r25.com^
+||fhbhwdepmifbv.website^
 ||fhcwqszcicdn.com^
 ||fhdclgbdcofxt.com^
 ||fhdsuqjm.com^
@@ -94900,6 +94981,7 @@ zylom.com###headerbar_privacy
 ||fibroidgizzen.com^
 ||fibromabunking.cyou^
 ||fibrtamk.in^
+||fibulaeanicut.com^
 ||fibularwinking.cyou^
 ||fichesflutier.qpon^
 ||fickletewing.com^
@@ -95046,6 +95128,7 @@ zylom.com###headerbar_privacy
 ||fiplvmuzlzprr.space^
 ||fipnhbnfbwxhc.site^
 ||fipqcyechylid.online^
+||fiptbcdtxckde.online^
 ||fiqnnneyfiwxw.online^
 ||fiqpkrqfrnpxn.space^
 ||fireflyengagement.com^$third-party
@@ -95080,6 +95163,7 @@ zylom.com###headerbar_privacy
 ||fishinghandcuff.com^
 ||fishki.net/code?
 ||fishmanjewism.com^
+||fishmetres.cyou^
 ||fishymonster.com^
 ||fiskaqqjajwqv.website^
 ||fistfulrilly.qpon^
@@ -95162,6 +95246,7 @@ zylom.com###headerbar_privacy
 ||fkqgtiebqzxaf.website^
 ||fkqklnhkzmkmz.site^
 ||fksnk.com^
+||fkueojwbncayz.space^
 ||fkvbhtjlwpyep.site^
 ||fkvgierwleawo.online^
 ||fkwvgofeidyde.website^
@@ -95598,6 +95683,7 @@ zylom.com###headerbar_privacy
 ||formatsquareabominable.com^
 ||formelamulae.com^
 ||formerdrearybiopsy.com^
+||formerrewall.cfd^
 ||formersbulls.qpon^
 ||formerseparation.com^
 ||formicbine.com^
@@ -95926,6 +96012,7 @@ zylom.com###headerbar_privacy
 ||frs2c.com^
 ||frs2c.com^$popup
 ||frshery.com^
+||frsigowaxxrvz.site^
 ||frtihyvwigowg.online^
 ||frtnoquwhksdm.space^
 ||frtya.com^
@@ -96079,6 +96166,7 @@ zylom.com###headerbar_privacy
 ||fumishfricace.com^
 ||funcallback.com^
 ||functionssubqueries.com^
+||functusmought.com^
 ||fundamentalobjected.com^
 ||fundescended.com^
 ||fundingchoicesmessages.google.com^
@@ -96795,6 +96883,7 @@ zylom.com###headerbar_privacy
 ||genieessp.com^
 ||genieesspv.jp^$third-party
 ||genieprosescherzi.qpon^
+||genieskerfsherry.cfd^
 ||geniistunnedmongol.cfd^
 ||genipspillion.com^
 ||geniusclip.eu.com^
@@ -96958,6 +97047,7 @@ zylom.com###headerbar_privacy
 ||gewjleqnsivvn.site^
 ||gewvtnyakcqcv.space^
 ||gewxrcuetanau.site^
+||gewyatwnspcoe.online^
 ||gexdrbaeokoxr.website^
 ||gezosteoma.cyou^
 ||gezutpsqziids.website^
@@ -97276,6 +97366,7 @@ zylom.com###headerbar_privacy
 ||glaredamorphalyam.qpon^
 ||glaredlotosessamekhs.qpon^
 ||glareoutgoingthey.com^
+||glarierhonorer.rest^
 ||glaringregister.com^
 ||glassedflogs.click^
 ||glassesoftruth.com^
@@ -97443,6 +97534,7 @@ zylom.com###headerbar_privacy
 ||gmpvyryunqvht.online^
 ||gmqtvtpboxxdx.online^
 ||gmtvffnainckk.space^
+||gmuxvfvapnynk.online^
 ||gmvcaoyeknplk.website^
 ||gmvovcfhjgrvt.online^
 ||gmwqootylhfcs.website^
@@ -97568,6 +97660,7 @@ zylom.com###headerbar_privacy
 ||goaffnk.com^
 ||goaffnk.com^$popup
 ||goagpwzflvpnx.online^
+||goajegbtlriwd.site^
 ||goakfsoloeapw.online^
 ||goalieshortly.com^
 ||goaserv.com^
@@ -97614,6 +97707,7 @@ zylom.com###headerbar_privacy
 ||goilyklykgejy.website^
 ||goingtabific.com^
 ||gointhe.space^$third-party
+||gojimnusuuppf.site^
 ||gojsvfahliydn.space^
 ||gokiekqieuued.online^
 ||gold2762.com^
@@ -97789,6 +97883,7 @@ zylom.com###headerbar_privacy
 ||gpfihqkvbcifz.space^
 ||gpfrmhkgcruue.online^
 ||gphbgsxsflkmx.website^
+||gpheudqgrcnkt.site^
 ||gphljspaprvsl.online^
 ||gphnmtjcyivjc.site^
 ||gpiebbxurugod.online^
@@ -97881,6 +97976,7 @@ zylom.com###headerbar_privacy
 ||granddaughterapexeuropean.com^
 ||granddaughterfeminist.com^
 ||grandeurtamper.com^
+||grandiose-object.com^$third-party
 ||grandiosepride.pro^
 ||granetmanurersirens.cfd^
 ||graniterelief.com^
@@ -97998,6 +98094,7 @@ zylom.com###headerbar_privacy
 ||griony.xyz^
 ||gripdownload.co^$third-party
 ||gripping-bread.com^
+||gripping-table.com^
 ||grippingdelay.com^
 ||gripplesnapedolci.cyou^
 ||gripspigyard.com^
@@ -98026,6 +98123,7 @@ zylom.com###headerbar_privacy
 ||grotespace.com^
 ||grotesquephilosophy.com^
 ||grotesquestate.pro^
+||grotsilly.com^
 ||grottosrecover.cyou^
 ||grotzenzelotic.com^
 ||grouchy-formal.pro^
@@ -98153,6 +98251,7 @@ zylom.com###headerbar_privacy
 ||gtovrvmyoobgs.space^
 ||gtpszlaxssynd.site^
 ||gtraiqgaqwlrk.website^
+||gttmtqoxwvuwf.website^
 ||gtunkeaczwwi.in^
 ||gtwqcejaekvjh.online^
 ||gtydpdpmhrhhu.site^
@@ -98314,14 +98413,17 @@ zylom.com###headerbar_privacy
 ||gvrrsfpjvgask.space^
 ||gvsbtyngvsmoe.online^
 ||gvsevgkqvgixo.site^
+||gvshyqntzohcmg.com^
 ||gvszsbtolzipu.site^
 ||gvt2.com^
 ||gvvoeqokbsewm.space^
+||gvwdjhwpwivby.website^
 ||gvwzokdttbsnj.online^
 ||gvxyyvdveimgk.space^
 ||gvyrxseoqvugu.online^
 ||gvyyuickvuwof.website^
 ||gvzdiuftzjhtq.online^
+||gvzhrjxyyvoau.space^
 ||gvztlapluvckr.online^
 ||gw.foodymange.com^
 ||gwalaissexruj.site^
@@ -98343,6 +98445,7 @@ zylom.com###headerbar_privacy
 ||gwngokhbfqybo.space^
 ||gwrqslmseajux.site^
 ||gwrsyyrghwnuo.space^
+||gwtkjjzopcvyt.online^
 ||gwvdcsktrvzjc.site^
 ||gwvnfgphqirtq.site^
 ||gwxxvkjahqe.com^
@@ -98352,9 +98455,11 @@ zylom.com###headerbar_privacy
 ||gwyztyahjamn.in^
 ||gx101.com^
 ||gxamstuuiqa.com^
+||gxanvsntrrmdm.site^
 ||gxbzhhvumlzrx.online^
 ||gxcmcnzgoxjcu.online^
 ||gxco96vpjfm5thllbo.cfd^
+||gxdxoikxecy.com^
 ||gxevbrfdmzkcq.space^
 ||gxfftsdvmekwu.site^
 ||gxfrctjcgfstn.website^
@@ -98460,6 +98565,7 @@ zylom.com###headerbar_privacy
 ||h4crrebc1mn9tlccmi96zjm.cfd^
 ||h4mxqjpoph2q8fg.rest^
 ||h52ek3i.de^
+||h58hwmrxlyxhzvfzncbzbrewp2c.cfd^
 ||h5lwvwj.top^
 ||h5mq78cmrklcrw8otwzhcj8l9if5tw154nxc.cfd^
 ||h66niuy6.xyz^
@@ -98598,6 +98704,7 @@ zylom.com###headerbar_privacy
 ||handymandeveloper.com^
 ||handyonion.com^
 ||hangdogshuntersudd.cyou^
+||hangepmweather.cfd^
 ||hangingduro.com^
 ||hangoverknock.com^
 ||hangshogginschiefty.cfd^
@@ -98721,6 +98828,7 @@ zylom.com###headerbar_privacy
 ||hauntequatorsent.com^
 ||hauntingdependent.pro^
 ||hauntymimmest.com^
+||haupiadived.com^
 ||hauufhgezl.com^
 ||havdate.com^
 ||haveameet.com^
@@ -98854,6 +98962,7 @@ zylom.com###headerbar_privacy
 ||hdkbxadnbxvua.online^
 ||hdksdknlgcnax.online^
 ||hdlcscvhoyuhs.online^
+||hdlswwdyfeztx.online^
 ||hdmxutcrtereb.online^
 ||hdnespmycyypw.site^
 ||hdnthowwkeibx.online^
@@ -99067,6 +99176,7 @@ zylom.com###headerbar_privacy
 ||hershipvenules.com^
 ||heruliaramus.com^
 ||herynore.com^
+||heshvanstatant.com^
 ||hesitationsection.com^
 ||hessafifqgqoq.online^
 ||hestherchiffer.com^
@@ -99414,6 +99524,7 @@ zylom.com###headerbar_privacy
 ||hjyhqbgodfdzg.website^
 ||hjyhvxdzawlwv.site^
 ||hjyqemsysixzs.site^
+||hjyumtm65zzv4pc5bytjf.rest^
 ||hjzfncxfojt.com^
 ||hkaixrkwqwubw.website^
 ||hkcreusidccff.online^
@@ -99887,6 +99998,7 @@ zylom.com###headerbar_privacy
 ||hptukeqdcwtue.online^
 ||hpvcrluqolote.website^
 ||hpwjnaonrpzjs.site^
+||hpwzqebwlqnsf.space^
 ||hpxcdn.com^
 ||hpxzpzdpwnhxj.online^
 ||hpyfemxn.com^
@@ -99954,6 +100066,7 @@ zylom.com###headerbar_privacy
 ||hrtye.com^
 ||hrtye.com^$popup
 ||hrtyh.com^$popup
+||hrvpxlzxpgauz.website^
 ||hrvpynyfxbxhc.online^
 ||hrwfrjwrekmqd.site^
 ||hrwiijarmrtsn.site^
@@ -100271,6 +100384,7 @@ zylom.com###headerbar_privacy
 ||hxnicvldneogf.online^
 ||hxogpzwcgfuex.space^
 ||hxomxwkfmxmzy.site^
+||hxpkkrsvieztv.online^
 ||hxtgnyqwykqrn.online^
 ||hxuaodojgvxbt.website^
 ||hxugzvxvfwam.com^
@@ -100659,6 +100773,7 @@ zylom.com###headerbar_privacy
 ||ifgjpvwaqyvof.online^
 ||ifigent.com^
 ||ifigent.com^$popup
+||ifknfqcfksyrb.space^
 ||iflqxkawkuanc.online^
 ||ifmazzwntwnwg.site^
 ||ifngekdnxqygk.site^
@@ -100673,6 +100788,7 @@ zylom.com###headerbar_privacy
 ||ifrwam.com^$third-party
 ||iftuzvnyudfus.online^
 ||ifuckedyourgf.com/api/spots/
+||ifvazkpifynte.site^
 ||ifvkcwzhysyia.site^
 ||ifvrcwxxbmvoo.website^
 ||ifxijbhztrtvp.site^
@@ -100702,6 +100818,7 @@ zylom.com###headerbar_privacy
 ||ignateignatepredominanteatable.com^
 ||ignateignatetame.com^
 ||ignefkiypvogx.site^
+||ignifylipworkbaizas.cyou^
 ||ignita.xyz^
 ||igniteandship.com/js/adcashign.js
 ||igniterads.com^$third-party
@@ -101335,6 +101452,7 @@ zylom.com###headerbar_privacy
 ||inhousead.net^
 ||inhumyszolcov.space^
 ||inigocorral.rest^
+||inilzbasplbsc.website^
 ||initdvgmzzrli.space^
 ||initiallybrigadebookstore.com^
 ||initlording.cyou^
@@ -102135,6 +102253,7 @@ zylom.com###headerbar_privacy
 ||izcftgjuemufo.site^
 ||izcjyeehxaesm.online^
 ||izdonegkaboga.website^
+||izdqjwkgioinb.site^
 ||izeczulkfstho.site^
 ||izeeto.com^
 ||izeeto.com^$document
@@ -102150,6 +102269,7 @@ zylom.com###headerbar_privacy
 ||izjbgrgowopaz.space^
 ||izjvndjendqdv.website^
 ||izjvodkymrzkt.site^
+||izkec4l744l7pvx5yjg5zp9rm6rjexlk9x.rest^
 ||izkgpsqkkhnqr.online^
 ||izkxnspcawiil.website^
 ||izkzzhiyxnm.com^
@@ -102270,6 +102390,7 @@ zylom.com###headerbar_privacy
 ||jargonscreagh.com^
 ||jargonthugconfessed.com^
 ||jarhormecouxio.cyou^
+||jarinasfermatapates.cfd^
 ||jaropmsrjnff.com^
 ||jarsneakymoisture.com^
 ||jarvispopsu.com^
@@ -102598,6 +102719,7 @@ zylom.com###headerbar_privacy
 ||jglezaldkyldn.online^
 ||jgmoxwbotwcoa.space^
 ||jgmqttacelivu.site^
+||jgnnmrntsghjk.online^
 ||jgnprdljkpexm.online^
 ||jgnzifxswczpu.site^
 ||jgovdupigzozf.online^
@@ -102725,6 +102847,7 @@ zylom.com###headerbar_privacy
 ||jjgscmamptmer.site^
 ||jjhlqnxekuzzj.space^
 ||jjhqlyesuecsb.site^
+||jjhtlikzclmvj.online^
 ||jjinvxrbfixvu.space^
 ||jjjgqtzlslhzi.online^
 ||jjjjaaasss.com^
@@ -102875,6 +102998,7 @@ zylom.com###headerbar_privacy
 ||joananthemy.com^
 ||joanordeal.com^
 ||jobamatic.com^$third-party
+||jobblesimphemopod.cyou^
 ||jobcqxflbyrbj.website^
 ||jobs.ch/public/scripts/modern/chunk-cookie-consent-modal.
 ||jobs.mobilemarketingreads.com^
@@ -102887,6 +103011,7 @@ zylom.com###headerbar_privacy
 ||jobvite.com/widget20.js$third-party
 ||jocelyntururi.rest^
 ||jockerspraich.com^
+||jockosigh.com^
 ||jodcvjpnvcmua.website^
 ||joeggpztztkhw.online^
 ||joemonster.org/i/js/cmp.js
@@ -102978,6 +103103,7 @@ zylom.com###headerbar_privacy
 ||jpavgtzkbjpwi.site^
 ||jpbphraoemadf.online^
 ||jpbsggqehlopl.online^
+||jpbszplfbscgj.site^
 ||jpcbwgndalsqk.online^
 ||jpcjzcrkrugie.online^
 ||jpcondmntznwm.site^
@@ -103270,7 +103396,9 @@ zylom.com###headerbar_privacy
 ||juicyads.me^
 ||juicycash.net^
 ||juicyjacens.com^
+||juihmbpgedcxr.site^
 ||jujuismrealize.com^
+||jukkaepeyfcnw.website^
 ||juklfwgznmzky.site^
 ||julgfzdftsxxd.space^
 ||julianoalvaroz12.com^
@@ -103613,6 +103741,7 @@ zylom.com###headerbar_privacy
 ||kanetolls.cyou^
 ||kangaroointentions.com^
 ||kanhqyioycepf.online^
+||kankrejmoulins.cyou^
 ||kannumegrains.shop^
 ||kanoodle.com^
 ||kanoodle.com^$popup
@@ -103687,6 +103816,7 @@ zylom.com###headerbar_privacy
 ||kbcqjwfylqlry.space^
 ||kbfsrlnmhtgas.space^
 ||kbhfgtanefcxr.website^
+||kbhgyvoquqcfz.online^
 ||kbhnhrkenrxcw.website^
 ||kbhskcsiawspn.store^
 ||kbhssowtajqru.space^
@@ -103855,6 +103985,7 @@ zylom.com###headerbar_privacy
 ||kentent.stre4mplay.one^$popup
 ||kentiagambrel.com^
 ||kentinedafile.org^
+||kentleflash.com^
 ||kentleocyte.com^
 ||keodqemqhvlbz.website^
 ||keoto.xyz^
@@ -103948,6 +104079,7 @@ zylom.com###headerbar_privacy
 ||kgbfawlsumiyn.space^
 ||kgbsumkmursvg.website^
 ||kgclhjgoauriu.site^
+||kgdfjmkouehtb.online^
 ||kgdvs9ov3l2aasw4nuts.com^
 ||kgfjrb711.com^
 ||kgfjrb711.com^$popup
@@ -104038,6 +104170,7 @@ zylom.com###headerbar_privacy
 ||kihbjhizmskug.online^
 ||kihkudwal.in^
 ||kihudevo.pro^
+||kiieoijxelipb.space^
 ||kiiewncsjkmon.site^
 ||kiiytlrwnoptz.site^
 ||kijbwvznaofju.website^
@@ -104392,6 +104525,7 @@ zylom.com###headerbar_privacy
 ||kolackyrunrighagein.cyou^
 ||koleyo.xyz^
 ||kolijitter.com^
+||kolisyards.rest^
 ||kolkhozchoile.cyou^
 ||kolkkaflatcap.com^
 ||kolkozcolitis.cyou^
@@ -104562,6 +104696,7 @@ zylom.com###headerbar_privacy
 ||krumanunsmote.com^
 ||krwwcwlkiresb.site^
 ||krxjzjiunbazz.website^
+||krxyqnbwtcakk.space^
 ||kryvidmqdmlnm.space^
 ||krzckkukg.com^
 ||krzkasckoqvad.site^
@@ -104667,6 +104802,7 @@ zylom.com###headerbar_privacy
 ||kugo.cc^$third-party
 ||kugqwiarq.in^
 ||kuichuamultani.cyou^
+||kujaflzus.in^
 ||kujhfycpovlsj.space^
 ||kujifkvgkygii.site^
 ||kukyzzgcbrwdl.online^
@@ -104837,6 +104973,7 @@ zylom.com###headerbar_privacy
 ||kzagvdulumvgl.site^
 ||kzahcasbveeyf.online^
 ||kzbmqhucftjkg.space^
+||kzccygvqbjpto.space^
 ||kzcueqsoyrjhy.online^
 ||kzdlxsnbeeugv.space^
 ||kzeaxmzil.in^
@@ -105047,6 +105184,7 @@ zylom.com###headerbar_privacy
 ||lardonsshahidirecited.cyou^
 ||lardonzapotec.com^
 ||lardylathercenter.com^
+||large-ear.pro^
 ||largeconfusion.com^
 ||laridaetrionfo.top^
 ||larinpayment.com^
@@ -105233,6 +105371,7 @@ zylom.com###headerbar_privacy
 ||lcwfabt3.com^$third-party
 ||lcwskakfwsyra.space^
 ||lcwuumcuzbjhp.site^
+||lcygixfi.in^
 ||lczoidhsuvuyu.site^
 ||ldaqsvgwamnwi.com^
 ||ldbcpitschnvz.space^
@@ -105598,6 +105737,7 @@ zylom.com###headerbar_privacy
 ||libertystmedia.com^$popup
 ||liberummorphoyet.cfd^
 ||libgetkotal.com^
+||libjtzkkrvcqu.website^
 ||libraeturkish.cyou^
 ||librateam.net^$all
 ||librmakhzan.cyou^
@@ -105691,6 +105831,7 @@ zylom.com###headerbar_privacy
 ||lilxvvndclgcs.space^
 ||lilysilk.com^*/cookie.min.js
 ||limbaafirekenlore.cyou^
+||limbaponcecharco.cyou^
 ||limbasmaoist.cyou^
 ||limbatalonsobud.cyou^
 ||limbeckmarled.com^
@@ -105732,6 +105873,7 @@ zylom.com###headerbar_privacy
 ||linenetibicen.cyou^
 ||linenvirginityclient.com^
 ||lineyalary.cyou^
+||linffaqpipfuq.site^
 ||lingywonners.cyou^
 ||liniyanowhat.cyou^
 ||linjeungullpumice.cfd^
@@ -105888,6 +106030,7 @@ zylom.com###headerbar_privacy
 ||livezombymil.com^$popup
 ||livingskantars.click^
 ||livingsspinule.cyou^
+||livjmqinkxmqb.space^
 ||livyncxvleiad.website^
 ||liwgmlfvpxbch.space^
 ||liwguwzzaydwo.site^
@@ -105920,6 +106063,7 @@ zylom.com###headerbar_privacy
 ||ljpnovfknjqyl.space^
 ||ljueytdnmpfsn.online^
 ||ljuknwtnaqlgq.site^
+||ljuxpmrcjkmsg.space^
 ||ljwaerigtjrxe.store^
 ||ljxpbshzqmnxd.site^
 ||ljyhzllzoymxq.space^
@@ -105973,6 +106117,7 @@ zylom.com###headerbar_privacy
 ||lldurjwqquqbk.site^
 ||lldycpfjiikho.com^
 ||llezfhne9x9tkxfg4o.cfd^
+||llezlguk.com^
 ||llfomyqtmwmmj.online^
 ||llfyjvskyxnsv.site^
 ||llglounvtctsl.site^
@@ -106512,6 +106657,7 @@ zylom.com###headerbar_privacy
 ||luggagesynchronize.com^
 ||luggedaswirl.cyou^
 ||luggedzabeta.com^
+||lugsomebibulus.click^
 ||luhbouguarwqh.site^
 ||luhmdpvtncllt.website^
 ||lukvmrrxwnxwa.online^
@@ -107726,6 +107872,7 @@ zylom.com###headerbar_privacy
 ||mgid.com^$document
 ||mgid.com^$popup
 ||mgieqnribzfxq.space^
+||mgjnhxlqbhv.com^
 ||mgkjakbwzcrla.online^
 ||mgl4yuoj4htpkz.cfd^
 ||mgladthereisso.com^
@@ -107817,6 +107964,7 @@ zylom.com###headerbar_privacy
 ||midriffdarby.cyou^
 ||midspanwheeze.click^
 ||midstcabals.com^
+||miefrrewdxras.site^
 ||miekasinine.com^
 ||miemhggznbjbxt.com^
 ||mierslkkekrml.website^
@@ -107889,6 +108037,7 @@ zylom.com###headerbar_privacy
 ||minasmantas.com^
 ||mincerspiqu.cyou^
 ||minciolebbek.click^
+||minderdecision.com^
 ||mindershrimp.com^
 ||mindersiwan.com^
 ||minderspresoak.com^
@@ -108208,6 +108357,7 @@ zylom.com###headerbar_privacy
 ||mndsrv.com^$popup
 ||mndvjhg.com^
 ||mndx1.com^
+||mnejnvpxwbyil.website^
 ||mnesticwiros.cfd^
 ||mnetads.com^
 ||mnevjhg.com^
@@ -108489,6 +108639,7 @@ zylom.com###headerbar_privacy
 ||morningstraws.com^
 ||morordermal.com^
 ||morroslegato.click^
+||morthgarudadragoon.cfd^
 ||mortimeracquire.com^
 ||mortimersocalledvolume.com^
 ||mortypush.com^
@@ -108938,6 +109089,7 @@ zylom.com###headerbar_privacy
 ||mvygzjxwwzcvd.online^
 ||mwanawadmxic.in^
 ||mwbamtruiyvrt.site^
+||mwbfchluxoovy.online^
 ||mwbhwpawseqch.website^
 ||mwbowrybfgbcx.space^
 ||mwdlngmxidwms.site^
@@ -109025,6 +109177,7 @@ zylom.com###headerbar_privacy
 ||myalgicknelt.com^
 ||myanimelist.net/c/i/images/event/
 ||myanimelist.net/js/cmp.js
+||myatonyprotectshangan.cyou^
 ||myaudioads.com^
 ||mybestcpm.com^
 ||mybestdc.com^$popup
@@ -109216,6 +109369,7 @@ zylom.com###headerbar_privacy
 ||naebodyeyes.com^
 ||naeietrjpjfng.space^
 ||nafftvhlfqwnc.online^
+||nafgvqgiikavy.online^
 ||nagaikaslojd.com^
 ||naggingfroglet.cfd^
 ||nagingembrawn.qpon^
@@ -109294,6 +109448,7 @@ zylom.com###headerbar_privacy
 ||naqcmtpruisyh.space^
 ||naqiwyjephxkt.site^
 ||narcosefeuar.rest^
+||nardeffulge.com^
 ||narduscutesyparelle.cfd^
 ||narenrosrow.com^
 ||narkalignevil.com^
@@ -109459,6 +109614,7 @@ zylom.com###headerbar_privacy
 ||ndcomemunica.com^$popup
 ||ndcyoghbozx.com^
 ||nddlfmvbww.com^
+||nddubgyefstjo.space^
 ||ndeaevniyitst.site^
 ||ndegj3peoh.com^
 ||ndenceschemica.org^
@@ -109890,6 +110046,7 @@ zylom.com###headerbar_privacy
 ||nightmarepainful.com^
 ||nightsclotheshazardous.com^
 ||nigroopheert.com^$popup
+||nihghthvhrjle.website^
 ||niimrloquvkhj.site^
 ||niiqckneigfhi.website^
 ||niismjhqtmqnq.space^
@@ -110077,6 +110234,7 @@ zylom.com###headerbar_privacy
 ||nmdsxbxarvpuh.online^
 ||nmdthrgpykmpo.website^
 ||nmebheeajgqz.com^
+||nmedhjklrofbq.site^
 ||nmeraclifaj.in^
 ||nmfglawsleujk.space^
 ||nmgdxeuophsqo.website^
@@ -110113,6 +110271,7 @@ zylom.com###headerbar_privacy
 ||nnakbqdeqeqyv.site^
 ||nnblhywxxvofw.space^
 ||nndauituswshm.space^
+||nndplagpjtdtp.site^
 ||nndsqdjpcrhan.site^
 ||nneagmdjdshrf.online^
 ||nngbfvlqkyunr.space^
@@ -110274,6 +110433,7 @@ zylom.com###headerbar_privacy
 ||notabl8.com^
 ||notableapple.com^
 ||notateslinsang.com^
+||notatesssingabysses.cfd^
 ||notebookballet.com^
 ||notebookdryersolution.com^
 ||notebookpoet.com^
@@ -110392,6 +110552,7 @@ zylom.com###headerbar_privacy
 ||npkvreezwdmbm.space^
 ||npkwklwnjnvzpj.com^
 ||nplutstbfgyso.online^
+||nplzwbknsuncy.site^
 ||npmfetklmwfzj.online^
 ||npmpkifgbiqar.online^
 ||npmtyfajkldkj.space^
@@ -110496,6 +110657,7 @@ zylom.com###headerbar_privacy
 ||nsfwalbum.com/efds435m432.js
 ||nsgegxtidrrlr.site^
 ||nshvjayrvuykf.online^
+||nshyeddlmogud.site^
 ||nsixrjjgqwio.com^
 ||nsjqdwapjiwbe.site^
 ||nslfxaqclyjdu.site^
@@ -110819,6 +110981,7 @@ zylom.com###headerbar_privacy
 ||nymssturvy.com^
 ||nyohikihjztcq.space^
 ||nyowisuptywgt.online^
+||nypersonprotected.org^
 ||nyphgxjomnbne.online^
 ||nyqisqlogwnnr.online^
 ||nyrexrfmqqsgc.site^
@@ -111083,6 +111246,7 @@ zylom.com###headerbar_privacy
 ||octetswales.qpon^
 ||octo25.me^
 ||octoatecopras.cyou^
+||octoipdhblqks.space^
 ||octonewjs.com^
 ||octopodouthut.cyou^
 ||octopuscreedpincers.com^
@@ -111176,6 +111340,7 @@ zylom.com###headerbar_privacy
 ||oelctjbbdajev.site^
 ||oemojleepbqkd.space^
 ||oempafnyfiexpe.com^
+||oendvllkbpazm.site^
 ||oenmjrmpcefuy.space^
 ||oenpvyvmonaqy.site^
 ||oepdduabkjtda.site^
@@ -111689,6 +111854,7 @@ zylom.com###headerbar_privacy
 ||omzmakqcynnbt.site^
 ||on-push.com^$third-party
 ||onad.eu^$popup
+||onandasmilee.com^
 ||onaregarde-pourvous.com/api/$third-party
 ||onasmiris.com^
 ||onatallcolumn.com^
@@ -112015,6 +112181,7 @@ zylom.com###headerbar_privacy
 ||oqblcfqnwsreo.online^
 ||oqbzwuamhwfy.in^
 ||oqdbkysendtnp.online^
+||oqdfvnjvrsqta.site^
 ||oqdwahriht.in^
 ||oqhbgxvk.com^
 ||oqilfrcvqhty.com^
@@ -112219,6 +112386,7 @@ zylom.com###headerbar_privacy
 ||ostgcawizznse.online^
 ||ostlon.com^
 ||ostlon.com^$popup
+||ostpozjwqtjhu.space^
 ||oswatzkzeowt.in^
 ||oswhzfmisqsfn.site^
 ||oswincvpxrs.com^
@@ -112419,6 +112587,7 @@ zylom.com###headerbar_privacy
 ||ouxwunbncunyap.com^
 ||ovalitydubs.com^
 ||ovalitysepultplenism.cfd^
+||ovalpapulae.click^
 ||ovardu.com^
 ||ovardu.com^$document
 ||ovardu.com^$popup
@@ -112481,6 +112650,7 @@ zylom.com###headerbar_privacy
 ||ovmg7ekv6vktn1rno9e.rest^
 ||ovn-banner.megatech.global^$image,domain=giovang.hair
 ||ovnccdqzclehr.site^
+||ovofagdhgjqqx.site^
 ||ovologyskyways.cyou^
 ||ovpniyavjvob.com^
 ||ovpukbvfluhnw.site^
@@ -112703,6 +112873,7 @@ zylom.com###headerbar_privacy
 ||p4h8nz7fbgu8npiiyhg24.cfd^
 ||p55abnw2pnsz0bo.icu^
 ||p6c8ggg8lu8r8o7ynijbp.cfd^
+||p6jz26hyq9m6wr466w4961.cfd^
 ||p6n0g0ia.xyz^
 ||p6umbefr9cvmuzv2f59jhxilm2mnolrwh7t8gu.cfd^
 ||p77xhk514uizilxooptznv8jehx.cfd^
@@ -113188,6 +113359,7 @@ zylom.com###headerbar_privacy
 ||pcguide.com/sp-push-worker-fb.js
 ||pcguide.com/wp-content/plugins/redefined-ads/
 ||pcitaaeimgifl.online^
+||pciykygquroef.site^
 ||pcjdovrvkaija.online^
 ||pcjfhudtfgbmm.site^
 ||pcktmkfjnkfqm.club^
@@ -114198,6 +114370,7 @@ zylom.com###headerbar_privacy
 ||plitchcaph.com^
 ||pljayblicfbcw.website^
 ||pljwgqmzwiirx.site^
+||plkfzcwtoxazm.online^
 ||plklgqedwlhfn.space^
 ||pllah.com^
 ||pllraqtbaonaa7uia9ddcveggfooia1xyz.com^
@@ -114281,6 +114454,7 @@ zylom.com###headerbar_privacy
 ||pmdxwtmaxpfos.space^
 ||pmedtitpghzvz.site^
 ||pmfahgvvqiyyz.online^
+||pmffnwbmqcyeh.site^
 ||pmfmtnykkgpsa.website^
 ||pmgubrnddynxa.online^
 ||pmjebtdravtun.site^
@@ -114718,6 +114892,7 @@ zylom.com###headerbar_privacy
 ||potdarmottoed.com^
 ||potenceblebsyuans.cfd^
 ||potherbiassed.cyou^
+||pothuntdoodia.cyou^
 ||pothutepu.com^
 ||potionsfurther.com^
 ||potoroomoonman.rest^
@@ -115483,6 +115658,7 @@ zylom.com###headerbar_privacy
 ||ptmswdrrentsd.site^
 ||ptmxnzknetfsl.site^
 ||ptn.divulg.org^
+||ptn7zwjq1i74x1gtxlx8nn6fmp.cfd^
 ||ptnjphvurekdw.space^
 ||ptnzbnbgllox.com^
 ||ptoakrok.net^$popup
@@ -115584,6 +115760,7 @@ zylom.com###headerbar_privacy
 ||pubscale.com^$third-party
 ||pubsrv.devhints.io^
 ||pubsunsethitherto.com^
+||pubtagmanager.com^
 ||pubtech.ai^$third-party
 ||pubtm.com^
 ||pubtrky.com^
@@ -115950,6 +116127,7 @@ zylom.com###headerbar_privacy
 ||pxbzlbujiopax.space^
 ||pxdtkukiwrgiy.site^
 ||pxfheijvtbkik.website^
+||pxflejiqzekjx.online^
 ||pxgruigwgorib.website^
 ||pxgynnjtdxwsb.site^
 ||pxhjcxcmfynxf.online^
@@ -116043,7 +116221,6 @@ zylom.com###headerbar_privacy
 ||q1media.com^$third-party
 ||q2i8kd5n.de^
 ||q35g17z5yvicu7.cfd^
-||q3ei4f.rophim10.asia^
 ||q4app.com/widgets/q4.cookiemonster.$script
 ||q4u5298s.xyz^
 ||q5ym7umz34k88g8j2jfvim.rest^
@@ -116210,6 +116387,7 @@ zylom.com###headerbar_privacy
 ||qfem4jigh7zbr6br18ofm.cfd^
 ||qfeozmawp.in^
 ||qfergnqrydhpz.site^
+||qffqhjqpjuwgh.website^
 ||qfgpgl.com^
 ||qfhbdinu.com^
 ||qfhvdwqycveuf.site^
@@ -116249,6 +116427,7 @@ zylom.com###headerbar_privacy
 ||qgkwnmyiwalgh.site^
 ||qgnjagnvbajux.online^
 ||qgooqrubsgwgk.online^
+||qgoxmkalmktln.space^
 ||qgpsrnpchevrc.site^
 ||qgpyyoipci.com^
 ||qgthiomylmdvo.online^
@@ -116382,6 +116561,7 @@ zylom.com###headerbar_privacy
 ||qlfqkjluvz.com^
 ||qlhbogdkshotr.website^
 ||qlhjhftuamztl.site^
+||qlhthxhmhgjkk.site^
 ||qlihcdthteggq.site^
 ||qliqxaxsajpls.space^
 ||qliwncicprtay.site^
@@ -116547,6 +116727,7 @@ zylom.com###headerbar_privacy
 ||qqjchhamewpmi.space^
 ||qqjlbzqlqouna.space^
 ||qqjtldyoobxpo.online^
+||qqkdleucxnanx.site^
 ||qqkfxyzjdfqfz.online^
 ||qqkwyhcvxntow.website^
 ||qqlbovjltdnoa.space^
@@ -116621,6 +116802,7 @@ zylom.com###headerbar_privacy
 ||qshiqigownotd.site^
 ||qsicrqoimhnzn.online^
 ||qsifmdjtagkcn.site^
+||qsiikbrqpfcld.site^
 ||qsiwng.com^
 ||qsixcaxkudcdk.online^
 ||qsjokchmucv.com^
@@ -116730,6 +116912,7 @@ zylom.com###headerbar_privacy
 ||qubmedkjzaidi.space^
 ||qudbmtsluirkx.site^
 ||queachycorer.com^
+||queasebervie.com^
 ||queasydashed.top^
 ||queasyrisers.com^
 ||queasytonight.com^
@@ -116903,6 +117086,7 @@ zylom.com###headerbar_privacy
 ||qwtag.com^
 ||qwtrmnaewnctq.space^
 ||qwubjdcxzwwpw.site^
+||qwuwfbfoqkihk.site^
 ||qwvcwefqcijv.com^
 ||qwvhatqjlfbmp.online^
 ||qwwamqzmpedqa.space^
@@ -117339,6 +117523,7 @@ zylom.com###headerbar_privacy
 ||rcobagxqggres.website^
 ||rcqeeybtrarwv.online^
 ||rcqeuzctbselw.site^
+||rcrillzpcjgto.site^
 ||rcvbtrhsuweuj.online^
 ||rcvlink.com^
 ||rcvlinks.com^
@@ -117603,6 +117788,7 @@ zylom.com###headerbar_privacy
 ||redirectthisclick.com^
 ||redirectvoluum.com^$popup
 ||redistedi.com^
+||redleglamista.cfd^
 ||redlightcenter.com^$third-party
 ||redoxesackton.rest^
 ||redpineapplemedia.com^$third-party
@@ -117778,6 +117964,7 @@ zylom.com###headerbar_privacy
 ||reliableparrot.biz^
 ||relicremote.com^
 ||relictimotyka.cfd^
+||reliedhounder.com^
 ||reliefraindues.com^
 ||relieved-solution.com^
 ||relieved-understanding.com^
@@ -117983,6 +118170,7 @@ zylom.com###headerbar_privacy
 ||retaingravely.com^
 ||retaliateseized.com^
 ||retaliatespiritual.com^
+||retansongbag.com^
 ||retapedamidase.com^
 ||retarddisposedespot.com^
 ||retarget2core.com^
@@ -118062,6 +118250,7 @@ zylom.com###headerbar_privacy
 ||revmasters.com^$popup,third-party
 ||revmasters.com^$third-party
 ||revmob.com^
+||revolthem.com^
 ||revolutiontelegram.com^
 ||revolver.news/wp-content/banners/
 ||revolvevelocitytrey.com^
@@ -118178,6 +118367,7 @@ zylom.com###headerbar_privacy
 ||rgybahkdsqnsz.website^
 ||rgzxscibgg.com^
 ||rh2yexwirpw7guh1h6fy3e2twn8.cfd^
+||rhabdomsemitic.click^
 ||rhamncurs.cyou^
 ||rhaphespooling.cyou^
 ||rhbgsycloyttn.website^
@@ -118538,6 +118728,7 @@ zylom.com###headerbar_privacy
 ||roadwaspfang.com^
 ||roamerprutoth.com^
 ||roamseffray.qpon^
+||roasted-reading.pro^
 ||roastoup.com^$popup
 ||roastwearwritten.com^
 ||robandsbosslet.cyou^
@@ -118580,6 +118771,7 @@ zylom.com###headerbar_privacy
 ||rockwound.site^$document
 ||rockyappliance.com^
 ||rockyspoons.com^
+||rocncjnsurfqt.site^
 ||rocoads.com^
 ||rocoads.com^$document
 ||rocoads.com^$popup
@@ -118871,6 +119063,7 @@ zylom.com###headerbar_privacy
 ||rrygyhpsnnzlq.site^
 ||rrypbcicshtso.online^
 ||rryzkhavvrpuj.online^
+||rrzaymoibbrxk.online^
 ||rs-stripe.com^
 ||rsalcch.com^
 ||rsaumsizjiugu.site^
@@ -118989,6 +119182,7 @@ zylom.com###headerbar_privacy
 ||rtttyluftwibw.online^
 ||rtty.in^
 ||rtudgresrsudg.online^
+||rtuotpldpcayn.space^
 ||rtutccflgcwyr.website^
 ||rtuzfqxltpbfy.online^
 ||rtveukrjijjve.site^
@@ -119218,6 +119412,7 @@ zylom.com###headerbar_privacy
 ||rwqoaodbhdwkcn.com^
 ||rwqtwhxumovoq.online^
 ||rwspxgughoejf.space^
+||rwtrxyoebcqpy.site^
 ||rwtsdjiik.com^
 ||rwuccrtjgbwll.site^
 ||rwupvdrxiaeyk.online^
@@ -119479,6 +119674,7 @@ zylom.com###headerbar_privacy
 ||salleamebean.com^
 ||salliesshipped.com^
 ||salmochufa.com^
+||salmoginward.com^
 ||salmoncontroversy.com^
 ||salmonsjudaize.com^
 ||salmuphahdgcc.site^
@@ -119781,6 +119977,7 @@ zylom.com###headerbar_privacy
 ||sclimyaguas.cyou^
 ||sclmbsrsdvcnx.site^
 ||scloluzwgfdvr.website^
+||sclsmqnkfytlz.site^
 ||scmfdhzvvw.com^
 ||scmp.com/misc/inkstone_sub_widget/
 ||scmp.com/sw.js
@@ -120098,6 +120295,7 @@ zylom.com###headerbar_privacy
 ||sehvayfhmjiph.website^
 ||seinesanisoyl.cyou^
 ||seineslimpsey.cfd^
+||seiningspanged.rest^
 ||seitekdhgusym.website^
 ||seitentipp.com^$third-party
 ||seityaquilon.com^
@@ -120170,6 +120368,7 @@ zylom.com###headerbar_privacy
 ||sentimentalhind.com^
 ||sentimentalrailing.com^
 ||sentimentbuttertrapped.com^
+||sentimentrichfling.org^
 ||sentimentssmuggleask.com^
 ||senzapudore.it^$popup,third-party
 ||senzari.com^$third-party
@@ -120665,6 +120864,7 @@ zylom.com###headerbar_privacy
 ||shuanshu.com.com^
 ||shuanshu.com.com^$popup
 ||shubadubadlskjfkf.com^
+||shuckedremerge.cfd^
 ||shuffle.com/*&clickID=$popup
 ||shuffleentrust.com^
 ||shukriya90.com^
@@ -121164,6 +121364,7 @@ zylom.com###headerbar_privacy
 ||sltoyacczmxip.online^
 ||sltraffic.com^
 ||sludgedskipper.cyou^
+||slugashake.rest^
 ||sluggedunbeget.top^
 ||sluicebubblecriminal.com^
 ||sluicechaise.com^
@@ -121319,6 +121520,7 @@ zylom.com###headerbar_privacy
 ||smubwisigsif.in^
 ||smudgecarpal.com^
 ||smudgesalcayde.cfd^
+||smugbicrons.click^
 ||smugismloper.cfd^
 ||smugnow.com^
 ||smutgamer.com/ta2b8ed9c305.js
@@ -121400,6 +121602,7 @@ zylom.com###headerbar_privacy
 ||snivelinginsect.com^
 ||snkgwapjqhnuy.site^
 ||snlaavecjmpja.online^
+||snluhjlurwlkp.space^
 ||snnbtgzmzfrvt.site^
 ||snobismlowman.click^
 ||snonsfsrfeh.com^
@@ -122697,6 +122900,7 @@ zylom.com###headerbar_privacy
 ||subscriptions.cbc.ca^$xmlhttprequest
 ||subsequenthysterical.com^
 ||subsidedjudgement.com^
+||subsignbiblos.cyou^
 ||subsignsodaic.com^
 ||substantialconcentration.com^
 ||substantialcurrency.pro^
@@ -122980,6 +123184,7 @@ zylom.com###headerbar_privacy
 ||svudqhdfklqzv.space^
 ||svvetmlkp.com^
 ||svvgztohvzxoj.online^
+||svwvrvxcajsoz.space^
 ||svxalnpilhmnl.online^
 ||svxdlllvtirib.site^
 ||svxjxlxdvzpev.online^
@@ -123216,6 +123421,7 @@ zylom.com###headerbar_privacy
 ||syzygaletchers.com^
 ||syzygalsawwort.cfd^
 ||syzygalvervepeculia.cyou^
+||szaakhpxrruum.site^
 ||szatemxctwmgl.site^
 ||szbnvinpvjihz.site^
 ||szboqosgaumos.space^
@@ -123526,6 +123732,7 @@ zylom.com###headerbar_privacy
 ||tavryuhcshdsr.website^
 ||tawk.to/*/audio/
 ||tawnbacefcz.com^
+||tawpyballet.com^
 ||tawsedbishops.cfd^
 ||tawxetolpu.com^
 ||taxadkyrgfdns.site^
@@ -124395,6 +124602,7 @@ zylom.com###headerbar_privacy
 ||tk9n49lolbtu1hlp7wgxz.cfd^
 ||tkaxszeqntbiu.online^
 ||tkbo.com^
+||tkbrzqpducdzo.site^
 ||tkbtgedqqopnz.site^
 ||tkdjmibffvzst.online^
 ||tkdlxkbgttsuj.space^
@@ -124703,6 +124911,7 @@ zylom.com###headerbar_privacy
 ||topkickimmi.com^
 ||topkicksinamay.cfd^
 ||toplist.raidrush.ws^$third-party
+||topmenpoppets.cyou^
 ||topmosthoatzin.qpon^
 ||topmostshrink.com^
 ||topmostsincereconsolation.com^
@@ -124794,6 +125003,7 @@ zylom.com###headerbar_privacy
 ||totymanglave.com^
 ||toucanmaple.biz^
 ||toucanmaple.pro^
+||toucansaiawong.com^
 ||touchesvapor.cyou^
 ||touchstronglymuseum.com^
 ||touldjosip.com^
@@ -124916,6 +125126,7 @@ zylom.com###headerbar_privacy
 ||tracerremaker.com^
 ||traceslocallynotable.com^
 ||track-campaing.club^$popup
+||track-tvope2.xyz^
 ||track-victoriadates.com^
 ||track-victoriadates.com^$popup
 ||track.10bet.com^
@@ -124978,6 +125189,7 @@ zylom.com###headerbar_privacy
 ||trackuity.com^$third-party
 ||trackvoluum.com^
 ||trackvoluum.com^$popup
+||trackwbamedia.com^
 ||trackwilltrk.com^
 ||trackwilltrk.com^$popup
 ||trackzd.com^
@@ -125121,6 +125333,7 @@ zylom.com###headerbar_privacy
 ||tratobid.com^
 ||traumasstrops.qpon^
 ||traumatic-initial.com^
+||traumatic-smell.com^
 ||traumaticpower.com^
 ||travel.mediaalpha.com/js/serve.js
 ||travelandtourworld.com/vf1h/
@@ -125426,6 +125639,7 @@ zylom.com###headerbar_privacy
 ||tsesmxqnhiihy.site^
 ||tsfidvbipwedg.site^
 ||tshvyovuuyxyh.site^
+||tsihbeldtbuwr.space^
 ||tsml.fun^
 ||tsml.fun^$popup
 ||tsmodelstube.com/fun/$image,~third-party
@@ -125914,6 +126128,7 @@ zylom.com###headerbar_privacy
 ||tzsmatvneyicj.space^
 ||tzsovmogeatxx.site^
 ||tzsvwlszwfa.com^
+||tzswddrvathuz.online^
 ||tzswoxsfjwsxl.space^
 ||tztbijfdycgdd.space^
 ||tzttazld.com^
@@ -125966,6 +126181,7 @@ zylom.com###headerbar_privacy
 ||uasxooeorosyz.site^
 ||uatu.newsquestdigital.co.uk^$third-party
 ||uatwechiwfeef.space^
+||uavcqhuhkdrny.online^
 ||uavnfdezxzote.site^
 ||uawdbluyply.com^
 ||uawxtipqoylci.space^
@@ -125977,6 +126193,7 @@ zylom.com###headerbar_privacy
 ||ubbsaxcfvmhmj.online^
 ||ubcvtnxiaah.com^
 ||ubebplueozjtr.website^
+||ubehnzdiqesat.space^
 ||ubelivablestrange.study^
 ||ubercpm.com^$third-party
 ||ubgomvvnftoom.space^
@@ -126293,6 +126510,7 @@ zylom.com###headerbar_privacy
 ||ukrjtyqqomrof.online^
 ||ukttprhczeozj.site^
 ||ukupwdygrdzfj.website^
+||ukutysiiuxhpe.online^
 ||ukvlnjcpnxsly.website^
 ||ukwwcstydteaq.website^
 ||ukxefaohvndbx.website^
@@ -126906,6 +127124,7 @@ zylom.com###headerbar_privacy
 ||uptopopunder.com^$popup
 ||uptorebionts.cfd^
 ||uptracefeis.com^
+||upumyerkcgorab.com^
 ||upuplet.net^
 ||upuplet.net^$popup
 ||upuplets.com^$popup
@@ -126981,6 +127200,7 @@ zylom.com###headerbar_privacy
 ||urgentlyrightypast.com^
 ||urgerrebasis.com^
 ||urgestammer.com^
+||urgqkrswjdwhx.online^
 ||urhikhwdttauq.online^
 ||urhtkaleyacnw.space^
 ||urimnugocfr.com^
@@ -127109,6 +127329,7 @@ zylom.com###headerbar_privacy
 ||usthirstypsalm.com^
 ||ustivofcu.com^
 ||ustjudajuremu.online^
+||ustrk.com^
 ||usuallybeholdapathetic.com^
 ||usualsparehumanity.com^
 ||usubtrxjxktis.online^
@@ -127199,6 +127420,7 @@ zylom.com###headerbar_privacy
 ||uufujrlqchjie.space^
 ||uuhapochhbjzl.site^
 ||uuhhghulm.com^
+||uuhilcymbprkl.website^
 ||uuidksinc.net^
 ||uukbtimmfcjtj.website^
 ||uukwovlodkrsj.space^
@@ -127210,6 +127432,7 @@ zylom.com###headerbar_privacy
 ||uumpciisuya.com^
 ||uunelfvhqvtbe.website^
 ||uuokdkiqpozyz.space^
+||uuovidcchivgw.site^
 ||uuqfsvairtiib.site^
 ||uuqznrzpjlast.site^
 ||uurufnyiiriee.online^
@@ -127480,6 +127703,7 @@ zylom.com###headerbar_privacy
 ||vanillanegotiationitem.com^
 ||vanishedfragranceracial.com^
 ||vannedrigsenbrave.cfd^
+||vannetpillet.com^
 ||vanrcoanza.in^
 ||vansfeudeefemmes.cyou^
 ||vape-phone.fr/bundles/webtoolcore/js/newCookieChoice.js
@@ -128809,6 +129033,7 @@ zylom.com###headerbar_privacy
 ||w6f5f8r9.fun^
 ||w7rqfu2r23yoxvtvmigyvcrque.cfd^
 ||w7u31ox8.xyz^
+||w88kwcuyxm4t8o87z8x.rest^
 ||w8j3w3vz7ymbtxmgfr13lqubz6yz8nr31k.cfd^
 ||w9kcl4q8umguc4.cfd^
 ||waardex.com^
@@ -128835,6 +129060,7 @@ zylom.com###headerbar_privacy
 ||waescyne.com^
 ||waeshana.com^
 ||waexhoxdqigad.space^
+||wafcmkroqmkwy.space^
 ||waffingmythism.cyou^
 ||wafmedia6.com^
 ||wafturebollard.com^
@@ -128996,6 +129222,7 @@ zylom.com###headerbar_privacy
 ||waspishmexican.com^
 ||wasqimet.net^
 ||wasqimet.net^$popup
+||wassplgphrjhw.site^
 ||wastabljellib.com^
 ||wasteful-clothes.com^
 ||wataxpf.com^
@@ -129030,6 +129257,7 @@ zylom.com###headerbar_privacy
 ||wattsstaxiscollins.cfd^
 ||watwait.com^
 ||waudeesestew.com^
+||wauksoutlip.cyou^
 ||waulspeter.com^
 ||wauqlvilrunuc.site^
 ||waust.at^
@@ -129086,6 +129314,7 @@ zylom.com###headerbar_privacy
 ||wbkvaqjukrhqo.site^
 ||wbmfujsctdtcly.com^
 ||wbmuakyzdpylq.website^
+||wbmyvlcdgxjnn.space^
 ||wbnidphydrpkz.site^
 ||wboptim.online^
 ||wboqkrlaxfxlsg.com^
@@ -129593,6 +129822,8 @@ zylom.com###headerbar_privacy
 ||whopping-click.com^
 ||whoppngzrzsyz.online^
 ||whopreinfersinuate.cfd^
+||whopsspears.com^
+||whorishcropped.rest^
 ||whorledebbets.cyou^
 ||whorlekiddush.com^
 ||whorltheines.cfd^
@@ -130119,6 +130350,7 @@ zylom.com###headerbar_privacy
 ||wopialxotgryv.online^
 ||wopsopnenix.com^
 ||woqntbxsygskz.site^
+||woqtqutcqvhqp.site^
 ||woqujgbfskthn.site^
 ||wordamazinglylamb.com^
 ||wordcount.im/js/ad.js
@@ -130419,6 +130651,7 @@ zylom.com###headerbar_privacy
 ||wtsbmtpmcsxvd.website^
 ||wtshkjtmmrvvi.online^
 ||wtufqkijiqssw.site^
+||wtuwgbjrkj.com^
 ||wtwfocbffqqzdz.com^
 ||wtwqoyfdsdekg.website^
 ||wtxtnklhhshhl.site^
@@ -130468,6 +130701,7 @@ zylom.com###headerbar_privacy
 ||wuvudpywmvqoo.online^
 ||wuvvpfgbqlfxy.site^
 ||wuwogyfkwifph.site^
+||wuwwgsrvcekbv.online^
 ||wuxhettgdwgfe.online^
 ||wuytb.com^
 ||wuytl.com^
@@ -130542,8 +130776,8 @@ zylom.com###headerbar_privacy
 ||wwtucxtfjczpn.site^
 ||wwukvmgeutahv.website^
 ||www-idm.com/wp-content/uploads/2022/02/bitcoin.png
-||www.baprangtv.com/2s.m3u8
-||www.baprangtv.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprangtv.com
+||www.baprang1.com/2s.m3u8
+||www.baprang1.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprang1.com
 ||www.bongdalu825.com^*.gif
 ||www.clbgamesvn.com/diendan/popup/popup.js$script,~third-party
 ||www.fuze-hill*.xyz^$popup
@@ -130725,6 +130959,7 @@ zylom.com###headerbar_privacy
 ||xatosmxz.in^
 ||xatsjwiuwtgkm.site^
 ||xauxpvmriexkj.space^
+||xavgsejayhyfr.site^
 ||xavhiszxjspce.website^
 ||xavions.shop^
 ||xavkatumdtxcf.online^
@@ -130783,6 +131018,7 @@ zylom.com###headerbar_privacy
 ||xceceoaqrmrjp.site^
 ||xceehglvudviv.space^
 ||xcelsiusadserver.com^
+||xceotlsa.in^
 ||xcgllrppxnakd.space^
 ||xcgqfltvwjepr.space^
 ||xchjfjdfvagmb.online^
@@ -130913,6 +131149,7 @@ zylom.com###headerbar_privacy
 ||xfwblpomxc.com^
 ||xfyvaaphnojmw.site^
 ||xfyzaercjwtew.online^
+||xgatoubrklgkb.space^
 ||xgaxtbrifshmc.website^
 ||xgbmuxkupngbn.website^
 ||xgbwvfzmfgcx.com^
@@ -130966,6 +131203,7 @@ zylom.com###headerbar_privacy
 ||xhand.com/player/html.php?aid=
 ||xhcdn.com/site/*/ntvb.gif
 ||xhdxoyupdowfb.space^
+||xhehiushctdgf.website^
 ||xhejkdggllorj.site^
 ||xheyqnwbsemjc.website^
 ||xhijvczo.com^
@@ -131258,6 +131496,7 @@ zylom.com###headerbar_privacy
 ||xoodnkycabiof.website^
 ||xooykomekousp.space^
 ||xopybuie.com^
+||xoqcbhzllsqsn.space^
 ||xoqeclyqarpjp.space^
 ||xoqrvickxqjgc.online^
 ||xorccgkevuhig.space^
@@ -131281,6 +131520,7 @@ zylom.com###headerbar_privacy
 ||xpfpctnclgruq.online^
 ||xpglvruebmgj.com^
 ||xphmbeda.com^
+||xphzkptqmfsbm.website^
 ||xpi.com.br/cookies-policy/
 ||xpi.com.br/mkt-infomoney-lgpd-proxy-apim/
 ||xpics.me/everyone.
@@ -131636,6 +131876,7 @@ zylom.com###headerbar_privacy
 ||xypmbdsisnrqe.site^
 ||xyqmulylfoizu.online^
 ||xyqumljcicsriz.com^
+||xyridgoemot.cyou^
 ||xyroxqxhjcjzd.store^
 ||xysterrevulse.cyou^
 ||xyuqvvrvdmelc.space^
@@ -131661,6 +131902,7 @@ zylom.com###headerbar_privacy
 ||xznkqochfqjdv.website^
 ||xzoxfwmmnnnjfv.com^
 ||xzqpz.com^
+||xzrghjevmksre.online^
 ||xzumxlpjeasmc.website^
 ||xzwotwmqemlmj.online^
 ||xzyhmezgytfsp.com^
@@ -131714,6 +131956,7 @@ zylom.com###headerbar_privacy
 ||yakxiaugxzbvr.site^
 ||yalipxglgamod.site^
 ||yaltgqwfwohby.online^
+||yamaexchange.com^
 ||yamanaisleepry.com^
 ||yamscharnel.com^
 ||yamufvzzuighn.site^
@@ -131781,6 +132024,7 @@ zylom.com###headerbar_privacy
 ||yb23b.com^
 ||ybasuhujdlpiw.site^
 ||ybawirztscdhp.online^
+||ybbserver.com^
 ||ybbserver.com^$popup
 ||ybcnevrcnyadv.site^
 ||ybeciemgtkgfk.website^
@@ -131811,6 +132055,7 @@ zylom.com###headerbar_privacy
 ||ybycgilqhqyib.website^
 ||ybzdctapkjfaj.website^
 ||ybzeafuujc.com^
+||yc2gn9ctbvweqn6qehp.rest^
 ||ycabzuutwyjqh.online^
 ||ycaihhkovkgwt.website^
 ||ycawzjpzbzgvl.online^
@@ -131860,6 +132105,7 @@ zylom.com###headerbar_privacy
 ||ydkfiwfeunayp.website^
 ||ydkwmya.com^
 ||ydkxuqwwpzivm.space^
+||ydmfiquboahcl.online^
 ||ydndlpotdqbur.site^
 ||ydpkqhkt.com^
 ||ydqpfwljyabhm.online^
@@ -132094,8 +132340,10 @@ zylom.com###headerbar_privacy
 ||yiwqcxwajqouq.website^
 ||yiyfzwzlpxbym.site^
 ||yizjfsgpdtkpq.space^
+||yizwpadmieynp.space^
 ||yjakwxjgjdweg.site^
 ||yjbbefafnukqy.com^
+||yjdzqszsqttiy.store^
 ||yjfhpbpnofkne.website^
 ||yjfivvaueahxg.space^
 ||yjflqogyltlsc.website^
@@ -132111,6 +132359,7 @@ zylom.com###headerbar_privacy
 ||yjopmnjbxlgys.site^
 ||yjotqzesimahl.online^
 ||yjpehuogudsoy.site^
+||yjpzkodmyavyz.online^
 ||yjrhhbqxj65yy1r.rest^
 ||yjrolqpqgpunr.space^
 ||yjsnhansijjpy.online^
@@ -132225,6 +132474,7 @@ zylom.com###headerbar_privacy
 ||ymvzpfzvtwohw.space^
 ||ymwgrmpsicymv.website^
 ||ymxcaxpqjnxvi.site^
+||ymyzlfouvnies.site^
 ||ymzukfvbwuofd.site^
 ||ynafusihflnzm.online^
 ||yncraysbbttkk.space^
@@ -132241,6 +132491,7 @@ zylom.com###headerbar_privacy
 ||ynlucjumrddkg.website^
 ||ynmxvsficbzpe.space^
 ||ynoeclxydzilx.website^
+||ynpmvvjiwrkbh.space^
 ||ynppqrvsmwfpz.space^
 ||ynpsubtm.com^
 ||ynqcvtvnmzrtw.site^
@@ -132414,6 +132665,7 @@ zylom.com###headerbar_privacy
 ||yqaatqlisyrma.site^
 ||yqantasacylcf.site^
 ||yqbbainsbsqmb.online^
+||yqdjggozddach.website^
 ||yqeaelhqycxcp.website^
 ||yqepkjcpcxnay.space^
 ||yqeshhkcliqgh.website^
@@ -132473,6 +132725,7 @@ zylom.com###headerbar_privacy
 ||yscexilehvsqq.site^
 ||yscorqzbhudtw.space^
 ||yscuspceqmprq.site^
+||yseaftztnuwjq.site^
 ||yseemjov.com^
 ||ysesials.net^
 ||ysesials.net^$popup
@@ -132646,6 +132899,7 @@ zylom.com###headerbar_privacy
 ||yxslciizhhers.website^
 ||yxwjlwthdrxb.com^
 ||yxwwyxmpowqnm.space^
+||yxybprvacrtcx.space^
 ||yxykanwovbzfr.site^
 ||yxzsrazzpbqek.website^
 ||yy9s51b2u05z.com^
@@ -132776,6 +133030,7 @@ zylom.com###headerbar_privacy
 ||zasitzzpxecon.site^
 ||zasqpmhvxuikt.space^
 ||zaswcaapdwzi.in^
+||zaswrahuvvru.in^
 ||zatzunbowjscy.website^
 ||zaunenurjcmin.site^
 ||zavcmzahutmqo.site^
@@ -132979,6 +133234,7 @@ zylom.com###headerbar_privacy
 ||zfqbutphtgciv.space^
 ||zfqmslr.com^
 ||zfqunezf.xyz^
+||zfqxyptkobvpq.online^
 ||zfsdnkzmheyg.com^
 ||zftrddvyha.com^
 ||zfueggndiarke.site^
@@ -133015,6 +133271,7 @@ zylom.com###headerbar_privacy
 ||zgslxodiumsly.site^
 ||zgsnanhxekuoh.space^
 ||zgtlbqmomygtn.site^
+||zgufqqyryecyj.online^
 ||zgufsietwrteo.website^
 ||zgvaicjdorgqa.website^
 ||zgvheawkcjoqb.online^
@@ -133100,6 +133357,7 @@ zylom.com###headerbar_privacy
 ||zinovu.com^
 ||ziodiuptkyked.website^
 ||ziodjoorfijuu.online^
+||zionismbrook.com^
 ||zioynaervpnht.space^
 ||zip65pe9m6opzro1pc97y28fbzinu9quy.cfd^
 ||zipatsunbochur.qpon^
@@ -133628,6 +133886,7 @@ zylom.com###headerbar_privacy
 ||zvzpopazdasxh.website^
 ||zwaar.net^
 ||zwaar.org^$third-party
+||zwbodmccixhnx.space^
 ||zwbrwixdzgxve.site^
 ||zwcuougbmsdbl.online^
 ||zwfbkyofoaqlj.site^
@@ -133695,6 +133954,7 @@ zylom.com###headerbar_privacy
 ||zybrdr.com^
 ||zybrdr.com^$popup
 ||zybspgmk.com^
+||zyctyhixejivr.online^
 ||zyfhytcqui.com^
 ||zyfsnsggeqdia.site^
 ||zygoojpfbiqdi.online^
